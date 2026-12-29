@@ -4,20 +4,10 @@ Due dates, marks, discussions, etc. are all on Canvas.
 
 ## Lecture Notes (Spring 2027)
 
-Most of the notes are in [Jupyter notebooks](https://jupyter.org/). [See here for an overview](https://colab.research.google.com/github/AllenDowney/ThinkPython/blob/v3/chapters/jupyter_intro.ipynb) 
-if you are unfamiliar with notebooks.
-
-**You don't need to install notebook software on your own computer**. They are
-easy to read on the web in a couple of ways:
-
-1. **Directly through their github web links.** Just click on the Github link.
-2. **Using the [Jupyter notebook viewer](https://nbviewer.jupyter.org/).** Paste
-  the github link into the viewer.
-3. **Use [Google Colab](https://colab.research.google.com/).** You will need a
-  (free) Google account to use it. With [Google Colab](https://colab.research.google.com/) 
-  you can open notebooks interactively in your web browser (and run cells
-  online), save and edit copies, and also get pretty much all Python libraries
-  you are likely to ever need.
+The textbook and some of the are in [Jupyter notebooks](https://jupyter.org/).
+You should be able to view them online by clicking the links below. If you want
+to try them interactively, then we recommend you download them and run them in
+[Google Colab](https://colab.research.google.com/).
 
 ### Week 1 (Jan 4 to Jan 8)
 
