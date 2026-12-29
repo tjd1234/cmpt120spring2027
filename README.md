@@ -14,7 +14,7 @@ to try them interactively, then we recommend you download them and run them in
 - Tues Jan 5: first day of classes for Spring 2027 semester
 - Read this textbook chapter: [chapter 0](textbook/chap00.ipynb)
 - [Lecture notes](lectures/):
-- Introductory slides: [introduction 1 (admin)](lectures/lecture1/introduction1.pptx), [introduction 2 (history etc.)](lectures/lecture1/introduction2.pptx), [introduction 3 (using Python)](lectures/lecture1/introduction3.pptx)
+   - [introduction 1 (admin)](lectures/lecture1/introduction1.pptx), [introduction 2 (history etc.)](lectures/lecture1/introduction2.pptx), [introduction 3 (using Python)](lectures/lecture1/introduction3.pptx)
 
 ### Week 2 (Jan 11 to Jan 15)
 
