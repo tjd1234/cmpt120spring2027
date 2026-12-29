@@ -29,7 +29,6 @@ easy to read on the web in a couple of ways:
 ### Week 2 (Jan 11 to Jan 15)
 
 - Read this textbook chapter: [chapter 1](textbook/chap01.ipynb)
-- Review these lecture notes: [chapter 1 lecture notes](lecture_notes/chapter1/chapter1_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 1 homework](lecture_notes/chapter1/homework1.ipynb) ([solutions](lecture_notes/chapter1/homework1_sol.ipynb))
@@ -37,7 +36,6 @@ easy to read on the web in a couple of ways:
 ### Week 3 (Jan 18 to Jan 22)
 
 - Read this textbook chapter: [chapter 2](textbook/chap02.ipynb)
-- Review these lecture notes: [chapter 2 lecture notes](lecture_notes/chapter2/chapter2_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 2 homework](lecture_notes/chapter2/homework2.ipynb) ([solutions](lecture_notes/chapter2/homework2_sol.ipynb))
@@ -45,7 +43,6 @@ easy to read on the web in a couple of ways:
 ### Week 4 (Jan 25 to Jan 29)
 
 - Read this textbook chapter: [chapter 3](textbook/chap03.ipynb)
-- Review these lecture notes: [chapter 3 lecture notes](lecture_notes/chapter3/chapter3_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 3 homework](lecture_notes/chapter3/homework3.ipynb) ([solutions](lecture_notes/chapter3/homework3_sol.ipynb))
@@ -54,10 +51,7 @@ easy to read on the web in a couple of ways:
 
 - Read this textbook chapter: 
   - [chapter 5](textbook/chap05.ipynb)
-  - *Optional*: [chapter 4](textbook/chap04.ipynb) is about turtle graphics,
-    which we will not cover on tests. But we will use turtle graphics in some
-    examples in lectures, so it is useful to read.
-- Review these lecture notes: [chapter 5 lecture notes](lecture_notes/chapter5/chapter5_lecture.ipynb) (optionally [chapter 4 lecture notes](lecture_notes/chapter4/chapter4_lecture.ipynb))
+  - [chapter 4](textbook/chap04.ipynb) (turtle graphics)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 5 homework](lecture_notes/chapter5/homework5.ipynb) ([solutions](lecture_notes/chapter5/homework5_sol.ipynb)) (optionally [chapter 4 homework](lecture_notes/chapter4/homework4.ipynb) ([solutions](lecture_notes/chapter4/homework4_sol.ipynb)))
@@ -65,7 +59,6 @@ easy to read on the web in a couple of ways:
 ### Week 6 (Feb 8 to Feb 12)
 
 - Read this textbook chapter: [chapter 5](textbook/chap05.ipynb), [chapter 6](textbook/chap06.ipynb)
-- Review these lecture notes: [chapter 5 lecture notes](lecture_notes/chapter5/chapter5_lecture.ipynb), [chapter 6 lecture notes](lecture_notes/chapter6/chapter6_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 5 homework](lecture_notes/chapter5/homework5.ipynb) ([solutions](lecture_notes/chapter5/homework5_sol.ipynb)), [chapter 6 homework](lecture_notes/chapter6/homework6.ipynb) ([solutions](lecture_notes/chapter6/homework6_sol.ipynb))
@@ -81,7 +74,6 @@ Reading week Feb 15 - Feb 19: no lectures, no labs
 - This week includes the topic of **while loops**. For some reason, the textbook
 does not cover while-loops, so please see the lecture notes and PowerPoint
 presentation.
-- Review these lecture notes: [chapter 7 lecture notes](lecture_notes/chapter7/chapter7_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 7 homework](lecture_notes/chapter7/homework7.ipynb) ([solutions](lecture_notes/chapter7/homework7_sol.ipynb))
@@ -89,7 +81,6 @@ presentation.
 ### Week 8 (Mar 1 to Mar 5)
 
 - Read this textbook chapter: [chapter 8](textbook/chap08.ipynb)
-- Review these lecture notes: [chapter 8 lecture notes](lecture_notes/chapter8/chapter8_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 8 homework](lecture_notes/chapter8/homework8.ipynb) ([solutions](lecture_notes/chapter8/homework8_sol.ipynb))
@@ -98,7 +89,6 @@ presentation.
 ### Week 9 (Mar 8 to Mar 12)
 
 - Read this textbook chapter: [chapter 9](textbook/chap09.ipynb)
-- Review these lecture notes: [chapter 9 lecture notes](lecture_notes/chapter9/chapter9_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice questions: [chapter 9 homework](lecture_notes/chapter9/homework9.ipynb) ([solutions](lecture_notes/chapter9/homework9_sol.ipynb))
@@ -107,7 +97,6 @@ presentation.
 ### Week 10 (Mar 15 to Mar 19)
 
 - Read this textbook chapter: [chapter 10](textbook/chap10.ipynb)
-- Review these lecture notes: [chapter 10 lecture notes](lecture_notes/chapter10/chapter10_lecture.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice problems:
@@ -121,7 +110,6 @@ presentation.
 
 - Fri Mar 26: no classes (Good Friday)
 - Read this textbook chapter: **none**
-- Review these lecture notes: [linear search](lecture_notes/chapter_algorithms/alg1_linear_search/alg1_linear_search.ipynb), [binary search](lecture_notes/chapter_algorithms/alg2_binary_search/alg2_binary_search.ipynb)
 - [Lecture notes](lectures/):
   - ...
 - Practice problems:
@@ -136,8 +124,6 @@ presentation.
 
 - Mon Mar 29: no class (Easter Monday)
 - Read this textbook chapter: **none**
-- Review these lecture notes:
-  [sorting](lecture_notes/chapter_algorithms/alg3_sorting/alg3_sorting.ipynb)
 - [Lecture notes](lectures/):
   - ...
 
